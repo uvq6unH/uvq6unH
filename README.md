@@ -1,6 +1,6 @@
-﻿<!-- Header Wave Banner -->
+<!-- Header Wave Banner -->
 <div align="center">
-  <img width="100%" alt="Josee — uvq6unH Header Banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:9333ea,100:fe428e&height=210&section=header&text=Josee&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=uvq6unH%20%E2%80%A2%20Builder%20%26%20Achievement%20Hunter&descAlignY=60&descColor=a9fef7&animation=fadeIn" />
+  <img width="100%" alt="Josee — uvq6unH Header Banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:9333ea,100:fe428e&height=210&section=header&text=Josee&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=uvq6unH%20%7C%20Builder%20%E2%80%A2%20Achievement%20Hunter&descAlignY=60&descColor=a9fef7&animation=fadeIn" />
 </div>
 
 <!-- Animated Typing Tagline -->
